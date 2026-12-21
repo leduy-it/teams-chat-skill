@@ -1,0 +1,15 @@
+{
+  "name": "leduy-it-teams-chat",
+  "owner": { "name": "Duy Le", "url": "https://github.com/leduy-it" },
+  "metadata": { "description": "teams-chat plugin by Duy Le" },
+  "plugins": [
+    {
+      "name": "teams-chat",
+      "source": "./",
+      "description": "Short Vietnamese work chat messages in one personal voice: status updates, blockers, handovers.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["teams", "chat", "status-update", "vietnamese"]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tin nhắn Teams"
+  short_description: "Soạn tin nhắn công việc bằng giọng của Duy: Done/In progress/Next, ngắn, xưng đúng người"
+  default_prompt: "Dùng $teams-chat soạn tin Teams gửi team: update status hôm nay, xưng t, có Done/In progress/Next và việc cần người khác làm."

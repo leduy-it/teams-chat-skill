@@ -1,0 +1,10 @@
+{
+  "name": "teams-chat",
+  "version": "1.0.0",
+  "description": "Draft short work chat messages (Microsoft Teams, Slack, Zalo) in Vietnamese in one consistent personal voice: Done / In progress / Next updates, blockers, handovers and quick thread replies.",
+  "author": { "name": "Duy Le", "url": "https://github.com/leduy-it" },
+  "homepage": "https://github.com/leduy-it/teams-chat-skill",
+  "repository": "https://github.com/leduy-it/teams-chat-skill",
+  "license": "MIT",
+  "keywords": ["teams", "chat", "status-update", "handover", "vietnamese", "writing"]
+}
