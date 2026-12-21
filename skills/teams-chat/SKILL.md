@@ -18,7 +18,8 @@ Người đọc lướt trên điện thoại giữa hai cuộc họp. **Đọc 
 - **Xưng hô theo người nhận.** Group ngang hàng: "t" / "ông" / tên. Với cấp trên hoặc khi mở báo cáo trang trọng: "Em gửi …", "anh ạ". Người dùng nói "ghi t" thì dùng "t" từ đầu đến cuối.
 - **Mở bằng một dòng**: mention + mục đích. Ví dụ "@A @B cc @C" rồi "T gửi update X – 18/12:" hoặc "T gửi bàn giao X nhé."
 - **Thân bằng nhóm Done / In progress / Next** (hoặc Gấp / Còn lại khi bàn giao), gạch đầu dòng "•", mỗi dòng một ý, động từ trước. Đánh dấu "[Blocker Resolved]" cho vướng đã gỡ.
-- **Thuật ngữ tiếng Anh giữ nguyên** (deploy, PR, branch, stable, blocker, take over). Không dịch gượng.
+- **Thuật ngữ và thao tác kỹ thuật giữ tiếng Anh chuẩn ngành, mix tự nhiên như dân dev nói**: deploy, merge, PR, branch, upload, prepare, publish, draft, rerun, retry, rollback, stable, blocker, take over. Viết "chạy lại prepare", "upload lại", "tạo draft", không dịch gượng thành "chuẩn bị lại", "tải lên lại", "bản nháp". Lệnh CLI, flag, path, mã lỗi để nguyên trong `code`.
+- **Ký tự như người gõ tay**: mũi tên dùng `->` chứ không dùng `→`; viết tắt thường ngày được ("ko", "đc", "r") nếu người dùng hay viết vậy. Tránh dấu và ký hiệu kiểu máy soạn (`→`, `—`, `“ ”`, bullet lồng nhiều tầng).
 - **Ngắn.** Không mở bài, không cảm ơn dài, không tóm tắt lại ở cuối. Kết bằng một câu đời thường: "Có gì ping t nha.", "ko có blocker gì lát xong".
 - **Trả lời nhanh trong thread** chỉ một hai dòng, trả đúng câu được hỏi ("Yep, … stable. Còn … t vẫn dev song song nhé.").
 - Không thêm emoji, lời đùa, cảm xúc hay chi tiết người dùng không đưa. Nếu họ tự đùa thì giữ.

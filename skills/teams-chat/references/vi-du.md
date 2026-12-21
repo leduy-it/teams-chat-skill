@@ -47,7 +47,7 @@ Việc làm dở (wip):
 • wip/feature-b: chưa merge, review còn 4 điểm (HANDOVER-b.md).
 
 Gấp:
-• … → nhờ Ops …
+• … -> nhờ Ops …
 
 Còn lại:
 • PR cũ … abandon giúp t.
